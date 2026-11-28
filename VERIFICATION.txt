@@ -1,0 +1,6 @@
+VERIFIED ENGINEERING AUDIT LITE — VERIFICATION SCOPE
+28 November2026
+
+Skill metadata/frontmatter and local Markdown links were checked. An independent static-only review used a separate synthetic invoice function and explicit contract. It identified a one-cent settlement boundary mismatch, proposed unexecuted cases, and preserved read-only scope. No native skill installation, project execution or broad model benchmark was performed for Lite. The included stock-gate example is a static teaching review; its proposed cases were not executed.
+
+Full-product55helper-test results describe the separate paid0.2.0runtime ZIP; they are not Lite runtime results or55model evaluations.
