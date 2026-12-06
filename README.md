@@ -48,6 +48,12 @@ These are local filesystem setup instructions, not a claim of native installatio
 
 The full helpers require Python 3.9+ and supported POSIX safe-I/O features. They create/validate evidence records and render reports; they do not automatically scan a project or execute its commands. All 10 engineering and 23 audit complete support rows remain instruction-only, with narrow measured subscopes reported separately. Recorded 55 local helper/integration cases are **not 55 model evaluations**. Neither version guarantees defect discovery or production readiness. Web3, IoT and ICS are outside the full release's support.
 
+## Full kit: choose your checkout
+
+The full **Verified Engineering Audit** is available on [Payhip](https://payhip.com/b/mEBy4?utm_source=github&utm_medium=repository&utm_campaign=agency_handoffs_dec2026) or [Gumroad](https://ahmediscape.gumroad.com/l/verified-engineering-audit?utm_source=github&utm_medium=repository&utm_campaign=agency_handoffs_dec2026). Both offer **US$49 Single** (one named user) and **US$149 Agency / Team** (up to five internal users in one organization), before any applicable checkout taxes.
+
+The same functional kit is included in both tiers; the license covers finished client deliverables, not redistribution of the reusable library. **The full kit's core instructions and references are mainly Arabic.** The English Lite example lets you inspect the approach before deciding whether the broader library fits your work. AI-host access is separate.
+
 ## License and scope
 
 This original Lite sampler is [MIT licensed](LICENSE), including commercial reuse with the required notice. The full package has separate commercial terms and is not included in the Lite license. No paid reference library, native conversation logs, account data or full-package evidence archives are included here.
